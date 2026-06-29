@@ -1,0 +1,57 @@
+[
+    {
+        "title": "Training Microcontroller Trainer in SMK N Pancur Batu Medan",
+        "year": "8 November 2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Process Engineer",
+        "description": "Component specifications, design creation, quality control, and teaching vocational school students.",
+        "image": "images/training mikro.jpeg",
+        "link": "https://example.com/solar-water"
+    },
+    {
+        "title": "Training and Teaching with Team at SMK N Pancur Batu",
+        "year": "9 November 2025",
+        "partner": "Intership CV Sarana Cipta Media ",
+        "role": "Process Engineer",
+        "description": "Can work in a team and lead in a job with Head School of Electronic School.",
+        "image": "images/Trainingteam.jpeg",
+        "link": "https://example.com/assembly-optimization"
+    },
+	{
+        "title": "Assembly and Soldering Trainer",
+        "year": "2025",
+        "partner": "CV Sarana Cipta Media",
+        "role": "Electronic Hardware Engineer",
+        "description": "Actively contributed to the physical assembly and soldering of electronic components onto microcontroller trainer circuit boards, ensuring reliable and precise hardware connections, and performing hardware troubleshooting.",
+        "image": "images/solder.jpeg",
+        "link": "https://example.com/assembly-optimization"
+    },
+    {
+        "title": "Developing an Automated Garage Prototype",
+        "year": "2025",
+        "partner": "Project CV Sarana Cipta Media",
+        "role": "Prototype Automation Engineer",
+        "description": "Developed an automated garage prototype utilizing an ESP32 controller board to measure distance and drive a servo motor, using an IR remote control as user input. The controller actuates the servo to 90 degrees to open the garage door when button 1 is pressed, and to 180 degrees to close it when button 2 is pressed, followed by comprehensive functional testing.",
+        "image": "images/garasi.jpeg",
+        "link": "https://example.com/prototype-garage"
+    },
+	{
+        "title": "Trial Error Programable Logic Controller Trainer",
+        "year": "22 Oktober 2025",
+        "partner": "CV Sarana Cipta Media",
+        "role": "Process Engineer",
+        "description": "Conducted thorough quality control on the Programmable Logic Controller (PLC) trainer set, validating that all physical wiring, input/output points, and hardware modules function correctly according to standard schematics, and executing final functional tests to ensure stable performance for user training.",
+        "image": "images/plc.jpeg",
+        "link": "https://example.com/plc-trainer-testing"
+    },
+	{
+        "title": "Human Machine Interface Haiwell Cloud SCADA Designer",
+        "year": "28 Oktober 2025",
+        "partner": "CV Sarana Cipta Media",
+        "role": "HMI Specialist",
+        "description": "Designed and performed quality control on a Human-Machine Interface (HMI) screen layout for a four-way intersection traffic light control system, ensuring optimal readability, seamless user experience, and correct visualization of signal states for operators.",
+        "image": "images/dua.jpeg",
+        "link": "https://example.com/hmi-traffic-light"
+    }
+	
+]

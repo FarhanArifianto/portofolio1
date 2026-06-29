@@ -1,0 +1,69 @@
+{
+    "name": "Farhan Arifianto - Fresh Graduate Electronic Engineering at Semarang State Polytechnic",
+    "description": "Electronic Engineering Diploma (D3) student at Semarang State Polytechnic with strong interest and hands-on experience in industrial automation, PLC systems, microcontroller programming, Internet of Things (IoT), and embedded systems. Experienced in designing, developing, troubleshooting, and maintaining automation and control systems. Skilled in working with sensors, actuators, HMI, smart farming systems, and industrial electronics. Passionate about learning new technologies and contributing to innovative engineering projects.",
+    "profileImage": "images/frhn.jpeg",
+
+    "email": "farhanarifianto67@gmail.com",
+    "phone": "+62 821-3482-8645",
+
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/farhan-arifianto-b42415376?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/farhanarifianto"
+        }
+    ],
+
+    "cv": {
+        "text": "Download CV",
+        "file": "docs/cv.pdf",
+        "icon": "fas fa-file-pdf"
+    },
+
+    "skills": [
+        {
+            "name": "Industrial Automation",
+            "icon": "fas fa-industry",
+            "level": 75
+        },
+        {
+            "name": "PLC Engineering",
+            "icon": "fas fa-microchip",
+            "level": 65
+        },
+        {
+            "name": "Microcontroller Programming",
+            "icon": "fas fa-code",
+            "level": 75
+        },
+        {
+            "name": "Internet of Things",
+            "icon": "fas fa-wifi",
+            "level": 70
+        },
+        {
+            "name": "Human Machine Interface",
+            "icon": "fas fa-desktop",
+            "level": 85
+        },
+        {
+            "name": "Smart Farming Systems",
+            "icon": "fas fa-seedling",
+            "level": 85
+            
+        },
+        {
+            "name": "Technical Analysis",
+            "icon": "fas fa-chart-line",
+            "level": 80
+        },
+        {
+            "name": "Teamwork & Leadership",
+            "icon": "fas fa-users",
+            "level": 80
+        }
+    ]
+}   

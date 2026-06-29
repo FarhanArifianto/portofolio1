@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Semarang State Polytechnic",
+		"logo": "images/polines-logo.png",
+        "major": "Diploma III Electronics Engineering",
+        "year": "2023 - 2026",
+        "description": "GPA 34.6 of 40.0 Electrical Engineering at Semarang State Polytechnic, Developed a solid foundation in analog and digital electronics, embedded systems, industrial automation, instrumentation, control engineering, and Internet of Things (IoT) technologies. Experienced in designing and implementing microcontroller-based projects, conducting laboratory experiments, troubleshooting electronic systems, and developing monitoring and control applications. Actively involved in practical engineering activities, technical projects, and collaborative problem-solving to strengthen analytical thinking, hands-on skills, and professional competencies in the field of electronics engineering. Passionate about innovation, smart technologies, and continuous learning to contribute effectively to the advancement of modern industrial and electronic systems."
+    },
+    {
+        "university": "SMK N 3 KENDAL",
+		"logo": "images/profilsmk.jpg",
+        "major": "Industrial Electronics Engineering",
+        "year": "2020 - 2023",
+        "description": "GPA 88.4/100 Focusing on Industrial Electronics Engieering at SMK N 3 KENDAL Acquired comprehensive knowledge in industrial electrical systems, electronic circuits, automation technology, PLC programming, motor control systems, instrumentation, and industrial maintenance. Strengthened practical competencies through laboratory activities, technical projects, and hands-on training focused on industrial applications. Gained valuable real-world experience during an internship at PT GS Battery, where responsibilities included supporting production processes, equipment maintenance, troubleshooting electrical and electronic systems, and applying industrial safety procedures in a manufacturing environment. This educational background fostered strong technical skills, problem-solving abilities, adaptability, and a solid understanding of industrial electronic systems and manufacturing operations."
+    }
+]
